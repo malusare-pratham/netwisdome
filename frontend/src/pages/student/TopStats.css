@@ -1,0 +1,153 @@
+/* 1. Dashboard (Inter) Font Import */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap');
+
+.top-stats-container {
+  display: flex;
+  gap: 15px;
+  width: 100%;
+  margin-bottom: 20px;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+.stat-card {
+  flex: 1;
+  padding: 12px 20px;
+  border-radius: 16px;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border: 1px solid #f1f5f9;
+  min-height: 100px;
+
+  /* 🔥 ORANGE SHADOW ADD */
+  box-shadow:
+    0 6px 18px rgba(255, 109, 0, 0.12),
+    0 2px 6px rgba(255, 109, 0, 0.06);
+
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  animation: floatOrangeStat 4.5s ease-in-out infinite;
+}
+
+.stat-card:hover {
+  transform: translateY(-3px);
+  border-color: #ff6d00;
+
+  /* 🔥 STRONGER ORANGE GLOW ON HOVER */
+  box-shadow:
+    0 12px 28px rgba(255, 109, 0, 0.22),
+    0 4px 10px rgba(255, 109, 0, 0.12);
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.icon-circle {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff4ed;
+  color: #ff6d00;
+  flex-shrink: 0;
+
+  /* subtle glow */
+  box-shadow: 0 4px 10px rgba(255, 109, 0, 0.25);
+}
+
+.title-info h4 {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: #1e293b;
+  letter-spacing: -0.4px;
+}
+
+.sub-text {
+  margin: 0;
+  font-size: 0.75rem;
+  color: #64748b;
+  font-weight: 600;
+}
+
+.status-pill {
+  background: #ff6d00;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-size: 0.7rem;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  white-space: nowrap;
+  box-shadow: 0 4px 10px rgba(255, 109, 0, 0.35);
+}
+
+.assignment-mini-list {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.mini-item {
+  flex: 1;
+  background: #f8fafc;
+  padding: 6px 10px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #475569;
+  border: 1px solid #f1f5f9;
+}
+
+.mini-score {
+  color: #ff6d00;
+  font-weight: 900;
+}
+
+/* 🌊 Soft floating animation */
+@keyframes floatOrangeStat {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-2px); }
+  100% { transform: translateY(0); }
+}
+
+/* 📱 Responsive Updates */
+@media (max-width: 900px) {
+  .top-stats-container {
+    flex-direction: column;
+    gap: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .stat-card {
+    padding: 12px 15px;
+  }
+
+  .assignment-mini-list {
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .title-info h4 {
+    font-size: 1rem;
+  }
+}

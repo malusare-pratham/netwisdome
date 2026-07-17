@@ -1,0 +1,95 @@
+/* 1. Dashboard (Inter) Font Import */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+.dashboard-layout {
+  display: flex;
+  background: transparent;
+  height: 100vh; /* Full viewport height */
+  overflow: hidden; /* Prevent body scroll */
+  font-family: 'Inter', sans-serif;
+}
+
+/* ⭐ CENTER SCROLLABLE CONTENT */
+.dashboard-content-scrollable {
+  flex: 1;
+  height: 100vh;
+  overflow-y: auto; /* Only this section scrolls */
+  scrollbar-width: none; /* Firefox sathi scrollbar hide */
+}
+
+.dashboard-content-scrollable::-webkit-scrollbar {
+  display: none; /* Chrome/Safari sathi scrollbar hide */
+}
+
+.dashboard-content-inner {
+  padding: 24px;
+  max-width: 100%;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.dashboard-content-inner::-webkit-scrollbar {
+  display: none;
+}
+
+.dashboard-assessment-btn-wrap {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 22px;
+  padding-right: 32px;
+}
+
+.dashboard-assessment-btn {
+  background: #fff4ed;
+  color: #ff6d00;
+  border: 1px solid rgba(255, 109, 0, 0.2);
+  padding: 7px 18px;
+  border-radius: 12px;
+  font-weight: 800;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.dashboard-assessment-btn:hover {
+  background: #ff6d00;
+  color: #ffffff;
+}
+
+/* ⭐ RIGHT PANEL FIXED */
+.dashboard-right-fixed {
+  width: 280px;
+  height: 100vh;
+  padding: 8px;
+  background: transparent;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  overflow-y: auto; /* Jar right content motha zala tar tithech scroll hoil */
+}
+
+/* Sidebar badal: Sidebar component madhe 'position: fixed' asne garjeche aahe */
+
+/* 📱 Responsive Layout */
+@media (max-width: 1024px) {
+  .dashboard-layout {
+    flex-direction: column;
+    height: auto;
+    overflow: visible;
+  }
+
+  .dashboard-content-scrollable, 
+  .dashboard-right-fixed {
+    width: 100%;
+    height: auto;
+    overflow: visible;
+  }
+}
+
+/* 📱 Mobile */
+@media (max-width: 480px) {
+  .dashboard-content-inner,
+  .dashboard-right-fixed {
+    padding: 12px;
+  }
+}

@@ -1,0 +1,109 @@
+/* 1. Dashboard (Inter) Font Import */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap');
+
+.progress-card {
+  background: white;
+  padding: 12px 20px;
+  border-radius: 16px;
+  width: 100%;
+  font-family: 'Inter', sans-serif;
+  box-sizing: border-box;
+  border: 1px solid #f1f5f9;
+
+  /* 🔥 ORANGE DEPTH SHADOW */
+  box-shadow:
+    0 6px 18px rgba(255, 109, 0, 0.10),
+    0 2px 6px rgba(255, 109, 0, 0.05);
+
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.progress-card:hover {
+  transform: translateY(-3px);
+  border-color: #ff6d00;
+
+  /* 🔥 STRONGER ORANGE GLOW */
+  box-shadow:
+    0 12px 26px rgba(255, 109, 0, 0.22),
+    0 4px 10px rgba(255, 109, 0, 0.12);
+}
+
+.progress-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  flex-wrap: nowrap;
+}
+
+.progress-header h4 {
+  margin: 0;
+  color: #1e293b;
+  font-size: 0.95rem;
+  font-weight: 800;
+  letter-spacing: -0.3px;
+}
+
+.header-icon {
+  color: #ff6d00;
+  flex-shrink: 0;
+
+  /* subtle icon glow */
+  filter: drop-shadow(0 2px 6px rgba(255, 109, 0, 0.45));
+}
+
+.progress-container {
+  margin: 10px 0;
+  width: 100%;
+}
+
+.progress-bar {
+  height: 8px;
+  background: #f1f5f9;
+  border-radius: 50px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  width: 68%;
+  height: 100%;
+  background: linear-gradient(90deg, #ff9100, #ff5500);
+  border-radius: 50px;
+
+  /* 🔥 GLOW ON BAR */
+  box-shadow: 0 0 10px rgba(255, 109, 0, 0.55);
+
+  transition: width 1s ease-in-out;
+}
+
+.progress-footer {
+  display: flex;
+  justify-content: flex-start;
+  margin-top: 6px;
+}
+
+.percent-text {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #ff6d00; /* 🔥 percent highlight */
+  font-family: 'Inter', sans-serif;
+}
+
+/* 📱 Responsive Media Queries */
+@media (max-width: 480px) {
+  .progress-card {
+    padding: 10px 15px;
+  }
+
+  .progress-header h4 {
+    font-size: 0.85rem;
+  }
+
+  .progress-bar {
+    height: 6px;
+  }
+
+  .percent-text {
+    font-size: 0.75rem;
+  }
+}
